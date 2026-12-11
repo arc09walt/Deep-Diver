@@ -6,33 +6,6 @@
 
 > *Let's find all the hidden digital knowledge.*
 
-## Tip jar
-
-Free forever — and a tip is never asked for before the work can be
-inspected. Run him first. Dive with him. Check the pond yourself.
-If he earned it, the jar is here — tip once, tip again next month,
-or never; he works exactly the same either way:
-
-<p align="center">
-  <a href="https://cash.app/$streamplay"><strong>💸 Tip the Diver</strong></a>
-</p>
-
-One button. It opens Cash App — you pick the amount there and
-confirm.
-
-**A small, honest archive diver for Windows.**
-
-The Deep Diver fetches documents from the world's public archives —
-declassified government paper, technical reports, trade journals,
-books — and files them on *your* machine, in a pond you own. He reads
-every document before he keeps it, fingerprints everything so nothing
-is ever filed twice, and writes down everything he *couldn't* reach
-in a gaps ledger. A dive that hides its gaps is lying about its
-coverage; this one doesn't.
-
-He was built to a bar: *an equal in standards and quality of search —
-not in speed.* Speed is not on the standards page. Honesty is.
-
 ## What he does
 
 - **Dives by catalogue, not by crawl.** Archives are harbours with
